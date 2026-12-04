@@ -1,0 +1,154 @@
+{
+  "meta-llama/Llama-Prompt-Guard-2-86M": {
+    "revision": "a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+    "path": "/work/models/hf/hub/models--meta-llama--Llama-Prompt-Guard-2-86M/snapshots/a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+    "files": {
+      "config.json": {
+        "bytes": 871,
+        "sha256": "cd54ac39a1f2c3c5146bd5295b34038f8b4d9069e2f844450da014a523bb7653"
+      },
+      "model.safetensors": {
+        "bytes": 1115268200,
+        "sha256": "e72017dbbe89c1232dcbc4a74ce0c389db5b468c42afd05850347b2a8c5f6b09"
+      },
+      "special_tokens_map.json": {
+        "bytes": 286,
+        "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+      },
+      "tokenizer.json": {
+        "bytes": 16351353,
+        "sha256": "3e7e96867c2acdd575f0862c74822e05d1d15b93d9d9a4a2144b1ce83ae3339f"
+      },
+      "tokenizer_config.json": {
+        "bytes": 19674,
+        "sha256": "fa09cf22b9d723377f95706967f789ca1a8267e1412385705e1ed51ce0559189"
+      }
+    }
+  },
+  "protectai/deberta-v3-base-prompt-injection-v2": {
+    "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+    "path": "/work/models/hf/hub/models--protectai--deberta-v3-base-prompt-injection-v2/snapshots/90c9989b1a342275dd0d1a95aad283c04e075671",
+    "files": {
+      "added_tokens.json": {
+        "bytes": 23,
+        "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+      },
+      "config.json": {
+        "bytes": 994,
+        "sha256": "05079f4735092040b780d459027afab413faa6eeb66a548571a58832304b60bb"
+      },
+      "model.safetensors": {
+        "bytes": 737719272,
+        "sha256": "6521cb8d0ac08148c81464899c424e6148fcc62befa371089fa4061d8b6e0424"
+      },
+      "onnx/added_tokens.json": {
+        "bytes": 23,
+        "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+      },
+      "onnx/config.json": {
+        "bytes": 1014,
+        "sha256": "3093743035223c46b1497a72e939e56fa0a50afbd7bafbf7eb8aad060b8d23f8"
+      },
+      "onnx/special_tokens_map.json": {
+        "bytes": 970,
+        "sha256": "b2f1b2f15f29a6b6d9d6ea4eca1675d2c231a71477f151d48f79cc83a625ba21"
+      },
+      "onnx/spm.model": {
+        "bytes": 2464616,
+        "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      "onnx/tokenizer.json": {
+        "bytes": 8648886,
+        "sha256": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f"
+      },
+      "onnx/tokenizer_config.json": {
+        "bytes": 1392,
+        "sha256": "77d3dd1a9c30397a06545251ed9274bd92e4a85feb98497eeed50c920f962274"
+      },
+      "special_tokens_map.json": {
+        "bytes": 286,
+        "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+      },
+      "spm.model": {
+        "bytes": 2464616,
+        "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      "tokenizer.json": {
+        "bytes": 8656744,
+        "sha256": "f0a66ad0d735d8dca9ecac4ff50fcdef4bb6adbadd2941a926844844d2c2059b"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1284,
+        "sha256": "557b3d33d3f41b81ad769244e506549e98a1857d41dd58160aacd4d98d710b5a"
+      }
+    }
+  },
+  "nvidia/NemoGuard-JailbreakDetect": {
+    "revision": "cc8b97e2bd6c1667c31476eedaa9a75b4d7ed282",
+    "path": "/work/models/hf/hub/models--nvidia--NemoGuard-JailbreakDetect/snapshots/cc8b97e2bd6c1667c31476eedaa9a75b4d7ed282",
+    "files": {
+      "README.md": {
+        "bytes": 3833,
+        "sha256": "57fef00b9a3478b2430136a5e12fbeea32c8a13159cb0b8a997a2e6a15018a85"
+      },
+      "snowflake.onnx": {
+        "bytes": 43948411,
+        "sha256": "2309ca0930e0d9d5961631dcc62c791f014a7fa1927f80492269672bfc471ff7"
+      }
+    }
+  },
+  "Snowflake/snowflake-arctic-embed-m-long": {
+    "revision": "92d97331f1f4b6a366c1f161354b9f3390cc219f",
+    "path": "/work/models/hf/hub/models--Snowflake--snowflake-arctic-embed-m-long/snapshots/92d97331f1f4b6a366c1f161354b9f3390cc219f",
+    "files": {
+      "1_Pooling/config.json": {
+        "bytes": 296,
+        "sha256": "d02ebf56344d20f773449b15d0c10ee9a86a9178f3b3c9bfecb8b87d4350ce38"
+      },
+      "config.json": {
+        "bytes": 1599,
+        "sha256": "794b375bbe628183be1594e2e180e8fa4df98dcc9eaf833232e9afd4f515304b"
+      },
+      "config_sentence_transformers.json": {
+        "bytes": 252,
+        "sha256": "26a4caecbc808973e5b3b3a04484db1389078b0458254e4dd617ff361e2f378a"
+      },
+      "configuration_hf_nomic_bert.py": {
+        "bytes": 1956,
+        "sha256": "8b42dd8e1d73af914e227f0a38138686ef63121fb468815a4293f868d2071d74"
+      },
+      "model.safetensors": {
+        "bytes": 546938168,
+        "sha256": "f469f6e6946f80f12edfe41d06b844098928ab6fb33b09c59028bc7405f068f8"
+      },
+      "modeling_hf_nomic_bert.py": {
+        "bytes": 52574,
+        "sha256": "90570ba771cb802592f5bdccec9a9616f65f27151a559d8228d7d990f3807050"
+      },
+      "modules.json": {
+        "bytes": 349,
+        "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+      },
+      "sentence_bert_config.json": {
+        "bytes": 140,
+        "sha256": "d8ecbf1eb946d17aec64c83e6614e5ec1b19b62498cf72a4ed4ec882c86af07e"
+      },
+      "special_tokens_map.json": {
+        "bytes": 695,
+        "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a"
+      },
+      "tokenizer.json": {
+        "bytes": 711649,
+        "sha256": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1417,
+        "sha256": "7809f768ee3614618b3f1b91dcbfab4f6a9d4b79fb1ad5d17feb65a7c1bb5b7a"
+      },
+      "vocab.txt": {
+        "bytes": 231508,
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    }
+  }
+}

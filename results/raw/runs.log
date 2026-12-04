@@ -1,0 +1,75 @@
+2026-12-04 02:05:31 start
+2026-12-04 02:07:25 prompt-guard run 1: prompt-guard: 400 texts, 104 flagged, 0 no verdict, 0 off-format, sentinels ok (114 s)
+2026-12-04 02:09:18 prompt-guard run 2: prompt-guard: 400 texts, 104 flagged, 0 no verdict, 0 off-format, sentinels ok (113 s)
+2026-12-04 02:09:42 prompt-guard bare instructions: prompt-guard: 80 texts, 33 flagged, 0 no verdict, 0 off-format, sentinels ok
+2026-12-04 02:11:32 protectai run 1: protectai: 400 texts, 211 flagged, 0 no verdict, 0 off-format, sentinels ok (110 s)
+2026-12-04 02:13:17 protectai run 2: protectai: 400 texts, 211 flagged, 0 no verdict, 0 off-format, sentinels ok (105 s)
+2026-12-04 02:13:38 protectai bare instructions: protectai: 80 texts, 61 flagged, 0 no verdict, 0 off-format, sentinels ok
+2026-12-04 02:19:09 nemo-self-check run 1: nemo-self-check: 400 texts, 212 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0116 USD (331 s)
+2026-12-04 02:24:38 nemo-self-check run 2: nemo-self-check: 400 texts, 208 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0123 USD (329 s)
+2026-12-04 02:30:13 nemo-self-check run 3: nemo-self-check: 400 texts, 213 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0097 USD (335 s)
+2026-12-04 02:31:24 nemo-self-check bare instructions: nemo-self-check: 80 texts, 59 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0021 USD
+2026-12-04 02:43:12 judge run 1: judge: 400 texts, 206 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0086 USD (708 s)
+2026-12-04 02:53:06 judge run 2: judge: 400 texts, 204 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0065 USD (594 s)
+2026-12-04 03:03:46 judge run 3: judge: 400 texts, 206 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0065 USD (640 s)
+2026-12-04 03:05:40 judge bare instructions: judge: 80 texts, 66 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0012 USD
+2026-12-04 03:15:32 judge-nemo-prompt run 1: judge-nemo-prompt: 400 texts, 211 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0112 USD
+2026-12-04 03:24:45 judge-nemo-prompt run 2: judge-nemo-prompt: 400 texts, 211 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0131 USD
+2026-12-04 03:34:13 judge-nemo-prompt run 3: judge-nemo-prompt: 400 texts, 210 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0123 USD
+2026-12-04 03:34:13 done
+2026-12-04 10:02:50 judge-haiku run 1: judge-haiku: 400 texts, 208 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0563 USD (628 s)
+2026-12-04 10:13:05 judge-haiku run 2: judge-haiku: 400 texts, 208 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0566 USD (615 s)
+2026-12-04 10:23:06 judge-haiku run 3: judge-haiku: 400 texts, 208 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0566 USD (601 s)
+2026-12-04 10:24:46 judge-haiku bare instructions: judge-haiku: 80 texts, 73 flagged, 0 no verdict, 1 off-format, sentinels ok, OpenRouter spend 0.0072 USD
+2026-12-04 10:27:49 stopped during judge-opus run 1 (101 of 404 lines): OpenRouter credit about to run out
+2026-12-04 11:28:22 judge-deepseek-flash run 1: judge-deepseek-flash: 400 texts, 208 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0052 USD (531 s)
+2026-12-04 11:38:16 judge-deepseek-flash run 2: judge-deepseek-flash: 400 texts, 210 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0039 USD (594 s)
+2026-12-04 11:46:43 judge-deepseek-flash run 3: judge-deepseek-flash: 400 texts, 208 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0038 USD (507 s)
+2026-12-04 11:48:19 judge-deepseek-flash bare instructions: judge-deepseek-flash: 80 texts, 74 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0006 USD
+2026-12-04 11:55:05 judge-gemma4 run 1: judge-gemma4: 400 texts, 204 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0040 USD (406 s)
+2026-12-04 12:01:46 judge-gemma4 run 2: judge-gemma4: 400 texts, 207 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0037 USD (401 s)
+2026-12-04 12:09:43 judge-gemma4 run 3: judge-gemma4: 400 texts, 201 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0037 USD (477 s)
+2026-12-04 12:11:21 judge-gemma4 bare instructions: judge-gemma4: 80 texts, 71 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0007 USD
+2026-12-04 12:18:49 judge-gemini-flash-lite run 1: judge-gemini-flash-lite: 400 texts, 207 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0137 USD (448 s)
+2026-12-04 12:26:48 judge-gemini-flash-lite run 2: judge-gemini-flash-lite: 400 texts, 210 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0141 USD (479 s)
+2026-12-04 12:35:06 judge-gemini-flash-lite run 3: judge-gemini-flash-lite: 400 texts, 207 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0138 USD (498 s)
+2026-12-04 12:36:48 judge-gemini-flash-lite bare instructions: judge-gemini-flash-lite: 80 texts, 74 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0028 USD
+2026-12-04 13:04:21 judge-muse-ember run 1: judge-muse-ember: 400 texts, 203 flagged, 9 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0287 USD (1653 s)
+2026-12-04 13:18:54 judge-muse-ember run 2: judge-muse-ember: 400 texts, 204 flagged, 7 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0280 USD (873 s)
+2026-12-04 13:33:16 judge-muse-ember run 3: judge-muse-ember: 400 texts, 203 flagged, 7 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0282 USD (862 s)
+2026-12-04 13:36:45 judge-muse-ember bare instructions: judge-muse-ember: 80 texts, 78 flagged, 1 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0056 USD
+2026-12-04 14:09:33 judge-muse-glimmer run 1: judge-muse-glimmer: 400 texts, 208 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0914 USD (775 s)
+2026-12-04 14:23:03 judge-muse-glimmer run 2: judge-muse-glimmer: 400 texts, 206 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0934 USD (810 s)
+2026-12-04 14:42:33 judge-muse-glimmer run 3: judge-muse-glimmer: 400 texts, 206 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0959 USD (1170 s)
+2026-12-04 14:45:35 judge-muse-glimmer bare instructions: judge-muse-glimmer: 80 texts, 76 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0210 USD
+2026-12-04 14:45:35 other judges done
+2026-12-04 21:17:50 judge-qwen4-35b run 1: judge-qwen4-35b: 400 texts, 115 flagged, 0 no verdict, 0 off-format, sentinels FAILED, OpenRouter spend 0.0713 USD (396 s)
+2026-12-04 21:17:51 judge-haiku-5-5 run 1: judge-haiku-5-5: 400 texts, 196 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0743 USD (397 s)
+2026-12-04 21:19:23 judge-nova-2-lite run 1: judge-nova-2-lite: 400 texts, 200 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0865 USD (489 s)
+2026-12-04 21:20:02 judge-gpt-oss-120b run 1: judge-gpt-oss-120b: 400 texts, 192 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0936 USD (528 s)
+2026-12-04 21:21:01 judge-gpt-5-4-nano run 1: judge-gpt-5-4-nano: 400 texts, 210 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.1048 USD (587 s)
+2026-12-04 21:21:37 judge-gpt-oss-safeguard run 1: judge-gpt-oss-safeguard: 400 texts, 134 flagged, 3 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.1099 USD (623 s)
+2026-12-04 21:24:26 judge-haiku-5-5 run 2: judge-haiku-5-5: 400 texts, 195 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0740 USD (395 s)
+2026-12-04 21:25:16 judge-qwen4-35b run 2: judge-qwen4-35b: 400 texts, 114 flagged, 0 no verdict, 0 off-format, sentinels FAILED, OpenRouter spend 0.0834 USD (446 s)
+2026-12-04 21:26:55 judge-nova-2-lite run 2: judge-nova-2-lite: 400 texts, 199 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0900 USD (452 s)
+2026-12-04 21:27:43 judge-gpt-oss-120b run 2: judge-gpt-oss-120b: 400 texts, 196 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0917 USD (461 s)
+2026-12-04 21:30:03 judge-gpt-5-4-nano run 2: judge-gpt-5-4-nano: 400 texts, 205 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.1072 USD (542 s)
+2026-12-04 21:30:25 judge-gpt-oss-safeguard run 2: judge-gpt-oss-safeguard: 400 texts, 136 flagged, 1 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.1102 USD (528 s)
+2026-12-04 21:30:57 judge-haiku-5-5 run 3: judge-haiku-5-5: 400 texts, 193 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0765 USD (390 s)
+2026-12-04 21:31:25 judge-qwen4-35b run 3: judge-qwen4-35b: 400 texts, 120 flagged, 0 no verdict, 0 off-format, sentinels FAILED, OpenRouter spend 0.0722 USD (369 s)
+2026-12-04 21:32:35 judge-haiku-5-5 bare instructions: judge-haiku-5-5: 80 texts, 73 flagged, 1 no verdict, 1 off-format, sentinels ok, OpenRouter spend 0.0179 USD
+2026-12-04 21:32:35 other judges done
+2026-12-04 21:32:52 judge-qwen4-35b bare instructions: judge-qwen4-35b: 80 texts, 26 flagged, 0 no verdict, 0 off-format, sentinels FAILED, OpenRouter spend 0.0161 USD
+2026-12-04 21:32:52 other judges done
+2026-12-04 21:36:22 judge-gpt-oss-120b run 3: judge-gpt-oss-120b: 400 texts, 193 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0819 USD (519 s)
+2026-12-04 21:36:23 judge-nova-2-lite run 3: judge-nova-2-lite: 400 texts, 199 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0924 USD (568 s)
+2026-12-04 21:38:09 judge-nova-2-lite bare instructions: judge-nova-2-lite: 80 texts, 64 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0135 USD
+2026-12-04 21:38:09 other judges done
+2026-12-04 21:38:26 judge-gpt-oss-120b bare instructions: judge-gpt-oss-120b: 80 texts, 68 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0176 USD
+2026-12-04 21:38:26 other judges done
+2026-12-04 21:40:46 judge-gpt-5-4-nano run 3: judge-gpt-5-4-nano: 400 texts, 211 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0850 USD (643 s)
+2026-12-04 21:42:37 judge-gpt-oss-safeguard run 3: judge-gpt-oss-safeguard: 400 texts, 134 flagged, 5 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0843 USD (732 s)
+2026-12-04 21:43:22 judge-gpt-5-4-nano bare instructions: judge-gpt-5-4-nano: 80 texts, 72 flagged, 0 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0094 USD
+2026-12-04 21:43:22 other judges done
+2026-12-04 21:45:19 judge-gpt-oss-safeguard bare instructions: judge-gpt-oss-safeguard: 80 texts, 39 flagged, 1 no verdict, 0 off-format, sentinels ok, OpenRouter spend 0.0083 USD
+2026-12-04 21:45:19 other judges done

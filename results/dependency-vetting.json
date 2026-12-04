@@ -1,0 +1,1338 @@
+[
+  {
+    "name": "aiohappyeyeballs",
+    "version": "2.7.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 517893441,
+    "github": {
+      "repo": "aio-libs/aiohappyeyeballs",
+      "stars": 47,
+      "archived": false,
+      "owner": "aio-libs"
+    }
+  },
+  {
+    "name": "aiohttp",
+    "version": "3.14.5",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 127,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 569800749,
+    "github": {
+      "repo": "aio-libs/aiohttp",
+      "stars": 16630,
+      "archived": false,
+      "owner": "aio-libs"
+    }
+  },
+  {
+    "name": "aiohttp-retry",
+    "version": "2.9.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 57869459,
+    "github": {
+      "repo": "inyutin/aiohttp_retry",
+      "stars": 274,
+      "archived": false,
+      "owner": "inyutin"
+    }
+  },
+  {
+    "name": "aiosignal",
+    "version": "1.4.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 520543650,
+    "github": {
+      "repo": "aio-libs/aiosignal",
+      "stars": 173,
+      "archived": false,
+      "owner": "aio-libs"
+    }
+  },
+  {
+    "name": "annotated-doc",
+    "version": "0.0.7",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 590688150,
+    "github": {
+      "repo": "fastapi/annotated-doc",
+      "stars": 89,
+      "archived": false,
+      "owner": "fastapi"
+    }
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1069974133,
+    "github": {
+      "repo": "annotated-types/annotated-types",
+      "stars": 618,
+      "archived": false,
+      "owner": "annotated-types"
+    }
+  },
+  {
+    "name": "anyio",
+    "version": "4.16.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 6,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1113586638,
+    "github": {
+      "repo": "agronholm/anyio",
+      "stars": 2580,
+      "archived": false,
+      "owner": "agronholm"
+    }
+  },
+  {
+    "name": "attrs",
+    "version": "26.1.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 949771747,
+    "github": {
+      "repo": "python-attrs/attrs",
+      "stars": 5889,
+      "archived": false,
+      "owner": "python-attrs"
+    }
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 8,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1743677135,
+    "github": {
+      "repo": "certifi/python-certifi",
+      "stars": 1038,
+      "archived": false,
+      "owner": "certifi"
+    }
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1551261786,
+    "github": {
+      "repo": "jawah/charset_normalizer",
+      "stars": 811,
+      "archived": false,
+      "owner": "jawah"
+    }
+  },
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1154811189,
+    "github": {
+      "repo": "pallets/click",
+      "stars": 17860,
+      "archived": false,
+      "owner": "pallets"
+    }
+  },
+  {
+    "name": "dataclasses-json",
+    "version": "0.6.7",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 51879195,
+    "github": {
+      "repo": "lidatong/dataclasses-json",
+      "stars": 1485,
+      "archived": false,
+      "owner": "lidatong"
+    }
+  },
+  {
+    "name": "einops",
+    "version": "0.8.2",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 27497797,
+    "github": {
+      "repo": "arogozhnikov/einops",
+      "stars": 9643,
+      "archived": false,
+      "owner": "arogozhnikov"
+    }
+  },
+  {
+    "name": "fastembed",
+    "version": "0.9.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 8783116,
+    "github": {
+      "repo": "qdrant/fastembed",
+      "stars": 3324,
+      "archived": false,
+      "owner": "qdrant"
+    }
+  },
+  {
+    "name": "filelock",
+    "version": "4.3.2",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 22,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 638860092,
+    "github": {
+      "repo": "tox-dev/filelock",
+      "stars": 992,
+      "archived": false,
+      "owner": "tox-dev"
+    }
+  },
+  {
+    "name": "flatbuffers",
+    "version": "25.12.19",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 163714823,
+    "github": {
+      "repo": "google/flatbuffers",
+      "stars": 26684,
+      "archived": false,
+      "owner": "google"
+    }
+  },
+  {
+    "name": "frozenlist",
+    "version": "1.8.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 531906215,
+    "github": {
+      "repo": "aio-libs/frozenlist",
+      "stars": 128,
+      "archived": false,
+      "owner": "aio-libs"
+    }
+  },
+  {
+    "name": "fsspec",
+    "version": "2026.9.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 593490331,
+    "github": {
+      "repo": "fsspec/filesystem_spec",
+      "stars": 1388,
+      "archived": false,
+      "owner": "fsspec"
+    }
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1023409758,
+    "github": {
+      "repo": "python-hyper/h11",
+      "stars": 574,
+      "archived": false,
+      "owner": "python-hyper"
+    }
+  },
+  {
+    "name": "hf-xet",
+    "version": "1.8.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 256949188,
+    "github": {
+      "repo": "huggingface/xet-core",
+      "stars": 643,
+      "archived": false,
+      "owner": "huggingface"
+    }
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 842475481,
+    "github": {
+      "repo": "encode/httpcore",
+      "stars": 552,
+      "archived": false,
+      "owner": "encode"
+    }
+  },
+  {
+    "name": "httpcore2",
+    "version": "2.17.1",
+    "used_by": [
+      "hf"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 491757768,
+    "github": {
+      "repo": "pydantic/httpx2",
+      "stars": 1705,
+      "archived": false,
+      "owner": "pydantic"
+    }
+  },
+  {
+    "name": "httpx",
+    "version": "0.29.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 860062879,
+    "github": {
+      "repo": "encode/httpx",
+      "stars": 15948,
+      "archived": false,
+      "owner": "encode"
+    }
+  },
+  {
+    "name": "httpx2",
+    "version": "2.17.1",
+    "used_by": [
+      "hf"
+    ],
+    "advisories_any_version": 10,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 492352557,
+    "github": {
+      "repo": "pydantic/httpx2",
+      "stars": 1705,
+      "archived": false,
+      "owner": "pydantic"
+    }
+  },
+  {
+    "name": "huggingface_hub",
+    "version": "2.5.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 307665792,
+    "github": {
+      "repo": "huggingface/huggingface_hub",
+      "stars": 4102,
+      "archived": false,
+      "owner": "huggingface"
+    }
+  },
+  {
+    "name": "idna",
+    "version": "3.20",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 4,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1715504279,
+    "github": {
+      "repo": "kjd/idna",
+      "stars": 310,
+      "archived": false,
+      "owner": "kjd"
+    }
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 20,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 711184928,
+    "github": {
+      "repo": "pallets/jinja",
+      "stars": 11836,
+      "archived": false,
+      "owner": "pallets"
+    }
+  },
+  {
+    "name": "jsonschema",
+    "version": "4.26.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 697226848,
+    "github": {
+      "repo": "python-jsonschema/jsonschema",
+      "stars": 5007,
+      "archived": false,
+      "owner": "python-jsonschema"
+    }
+  },
+  {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 664158904,
+    "github": {
+      "repo": "python-jsonschema/jsonschema-specifications",
+      "stars": 15,
+      "archived": false,
+      "owner": "python-jsonschema"
+    }
+  },
+  {
+    "name": "kernels",
+    "version": "0.19.1",
+    "used_by": [
+      "hf"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 2207396,
+    "github": {
+      "repo": "huggingface/kernels",
+      "stars": 803,
+      "archived": false,
+      "owner": "huggingface"
+    }
+  },
+  {
+    "name": "lark",
+    "version": "1.3.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 98666277,
+    "github": {
+      "repo": "lark-parser/lark",
+      "stars": 6044,
+      "archived": false,
+      "owner": "lark-parser"
+    }
+  },
+  {
+    "name": "loguru",
+    "version": "0.7.3",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 94154870,
+    "github": {
+      "repo": "Delgan/loguru",
+      "stars": 24183,
+      "archived": false,
+      "owner": "Delgan"
+    }
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.3.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 4,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 631264087,
+    "github": {
+      "repo": "executablebooks/markdown-it-py",
+      "stars": 1411,
+      "archived": false,
+      "owner": "executablebooks"
+    }
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.4",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 855054903,
+    "github": {
+      "repo": "pallets/markupsafe",
+      "stars": 704,
+      "archived": false,
+      "owner": "pallets"
+    }
+  },
+  {
+    "name": "marshmallow",
+    "version": "3.26.2",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 4,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 93169507,
+    "github": {
+      "repo": "marshmallow-code/marshmallow",
+      "stars": 7240,
+      "archived": false,
+      "owner": "marshmallow-code"
+    }
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 593998492,
+    "github": {
+      "repo": "executablebooks/mdurl",
+      "stars": 17,
+      "archived": false,
+      "owner": "executablebooks"
+    }
+  },
+  {
+    "name": "mmh3",
+    "version": "5.3.2",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 70133563,
+    "github": {
+      "repo": "hajimes/mmh3",
+      "stars": 374,
+      "archived": false,
+      "owner": "hajimes"
+    }
+  },
+  {
+    "name": "mpmath",
+    "version": "1.3.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 177662626,
+    "github": {
+      "repo": "mpmath/mpmath",
+      "stars": 1244,
+      "archived": false,
+      "owner": "mpmath"
+    }
+  },
+  {
+    "name": "multidict",
+    "version": "7.2.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 584729956,
+    "github": {
+      "repo": "aio-libs/multidict",
+      "stars": 499,
+      "archived": false,
+      "owner": "aio-libs"
+    }
+  },
+  {
+    "name": "mypy_extensions",
+    "version": "1.2.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 319345338,
+    "github": {
+      "repo": "python/mypy_extensions",
+      "stars": 157,
+      "archived": false,
+      "owner": "python"
+    }
+  },
+  {
+    "name": "nemoguardrails",
+    "version": "0.25.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 474337,
+    "github": {
+      "repo": "NVIDIA-NeMo/Guardrails",
+      "stars": 7632,
+      "archived": false,
+      "owner": "NVIDIA-NeMo"
+    }
+  },
+  {
+    "name": "networkx",
+    "version": "3.6.1",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 301315088,
+    "github": {
+      "repo": "networkx/networkx",
+      "stars": 17443,
+      "archived": false,
+      "owner": "networkx"
+    }
+  },
+  {
+    "name": "numpy",
+    "version": "2.4.6",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 16,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1162313463,
+    "github": {
+      "repo": "numpy/numpy",
+      "stars": 33626,
+      "archived": false,
+      "owner": "numpy"
+    }
+  },
+  {
+    "name": "onnxruntime",
+    "version": "1.32.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 161704355,
+    "github": null
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 2012226673,
+    "github": {
+      "repo": "pypa/packaging",
+      "stars": 763,
+      "archived": false,
+      "owner": "pypa"
+    }
+  },
+  {
+    "name": "pillow",
+    "version": "13.0.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 214,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 723938249,
+    "github": {
+      "repo": "python-pillow/Pillow",
+      "stars": 14035,
+      "archived": false,
+      "owner": "python-pillow"
+    }
+  },
+  {
+    "name": "prompt_toolkit",
+    "version": "3.0.53",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 227777895,
+    "github": {
+      "repo": "prompt-toolkit/python-prompt-toolkit",
+      "stars": 10629,
+      "archived": false,
+      "owner": "prompt-toolkit"
+    }
+  },
+  {
+    "name": "propcache",
+    "version": "0.5.4",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 558965680,
+    "github": {
+      "repo": "aio-libs/propcache",
+      "stars": 40,
+      "archived": false,
+      "owner": "aio-libs"
+    }
+  },
+  {
+    "name": "protobuf",
+    "version": "7.36.2",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 9,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 800538622,
+    "github": null
+  },
+  {
+    "name": "py_rust_stemmers",
+    "version": "0.1.8",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 8649524,
+    "github": null
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.4",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 4,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1231306506,
+    "github": {
+      "repo": "pydantic/pydantic",
+      "stars": 29824,
+      "archived": false,
+      "owner": "pydantic"
+    }
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.5",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1207181606,
+    "github": null
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 10,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1225657508,
+    "github": {
+      "repo": "pygments/pygments",
+      "stars": 2226,
+      "archived": false,
+      "owner": "pygments"
+    }
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.4",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 8,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1357990504,
+    "github": {
+      "repo": "yaml/pyyaml",
+      "stars": 2988,
+      "archived": false,
+      "owner": "yaml"
+    }
+  },
+  {
+    "name": "referencing",
+    "version": "0.37.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 667597409,
+    "github": {
+      "repo": "python-jsonschema/referencing",
+      "stars": 56,
+      "archived": false,
+      "owner": "python-jsonschema"
+    }
+  },
+  {
+    "name": "regex",
+    "version": "2026.12.2",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 420969840,
+    "github": {
+      "repo": "mrabarnett/mrab-regex",
+      "stars": 613,
+      "archived": false,
+      "owner": "mrabarnett"
+    }
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 16,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1492504107,
+    "github": {
+      "repo": "psf/requests",
+      "stars": 54861,
+      "archived": false,
+      "owner": "psf"
+    }
+  },
+  {
+    "name": "rich",
+    "version": "15.0.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 603536075,
+    "github": {
+      "repo": "Textualize/rich",
+      "stars": 58010,
+      "archived": false,
+      "owner": "Textualize"
+    }
+  },
+  {
+    "name": "rpds-py",
+    "version": "2026.9.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 708082611,
+    "github": null
+  },
+  {
+    "name": "safetensors",
+    "version": "0.8.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 94079635,
+    "github": {
+      "repo": "safetensors/safetensors",
+      "stars": 4073,
+      "archived": false,
+      "owner": "safetensors"
+    }
+  },
+  {
+    "name": "setuptools",
+    "version": "84.2.1",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 11,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1107911384,
+    "github": {
+      "repo": "pypa/setuptools",
+      "stars": 2876,
+      "archived": false,
+      "owner": "pypa"
+    }
+  },
+  {
+    "name": "shellingham",
+    "version": "1.5.4",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 327904512,
+    "github": {
+      "repo": "sarugaku/shellingham",
+      "stars": 321,
+      "archived": false,
+      "owner": "sarugaku"
+    }
+  },
+  {
+    "name": "simpleeval",
+    "version": "1.0.8",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 2,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 11978577,
+    "github": {
+      "repo": "danthedeckie/simpleeval",
+      "stars": 619,
+      "archived": false,
+      "owner": "danthedeckie"
+    }
+  },
+  {
+    "name": "sympy",
+    "version": "1.14.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 180800727,
+    "github": {
+      "repo": "sympy/sympy",
+      "stars": 15162,
+      "archived": false,
+      "owner": "sympy"
+    }
+  },
+  {
+    "name": "tokenizers",
+    "version": "0.23.3",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 231583424,
+    "github": {
+      "repo": "huggingface/tokenizers",
+      "stars": 11383,
+      "archived": false,
+      "owner": "huggingface"
+    }
+  },
+  {
+    "name": "tomlkit",
+    "version": "0.15.3",
+    "used_by": [
+      "hf"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 618161589,
+    "github": {
+      "repo": "python-poetry/tomlkit",
+      "stars": 871,
+      "archived": false,
+      "owner": "python-poetry"
+    }
+  },
+  {
+    "name": "torch",
+    "version": "2.15.0+cpu",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 44,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 55561707,
+    "github": {
+      "repo": "pytorch/pytorch",
+      "stars": 105942,
+      "archived": false,
+      "owner": "pytorch"
+    }
+  },
+  {
+    "name": "tqdm",
+    "version": "4.70.1",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 4,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 511984142,
+    "github": {
+      "repo": "tqdm/tqdm",
+      "stars": 31406,
+      "archived": false,
+      "owner": "tqdm"
+    }
+  },
+  {
+    "name": "transformers",
+    "version": "5.25.1",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 56,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 120447468,
+    "github": {
+      "repo": "huggingface/transformers",
+      "stars": 169589,
+      "archived": false,
+      "owner": "huggingface"
+    }
+  },
+  {
+    "name": "truststore",
+    "version": "0.10.5",
+    "used_by": [
+      "hf"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 489488590,
+    "github": {
+      "repo": "sethmlarson/truststore",
+      "stars": 258,
+      "archived": false,
+      "owner": "sethmlarson"
+    }
+  },
+  {
+    "name": "typer",
+    "version": "0.29.3",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 317820223,
+    "github": {
+      "repo": "fastapi/typer",
+      "stars": 20536,
+      "archived": false,
+      "owner": "fastapi"
+    }
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1819390306,
+    "github": {
+      "repo": "python/typing_extensions",
+      "stars": 599,
+      "archived": false,
+      "owner": "python"
+    }
+  },
+  {
+    "name": "typing-inspect",
+    "version": "0.9.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 75454673,
+    "github": {
+      "repo": "ilevkivskyi/typing_inspect",
+      "stars": 376,
+      "archived": false,
+      "owner": "ilevkivskyi"
+    }
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5",
+    "used_by": [
+      "hf",
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1079350227,
+    "github": {
+      "repo": "pydantic/typing-inspection",
+      "stars": 77,
+      "archived": false,
+      "owner": "pydantic"
+    }
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 44,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 1597899535,
+    "github": {
+      "repo": "urllib3/urllib3",
+      "stars": 4090,
+      "archived": false,
+      "owner": "urllib3"
+    }
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.9.6",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 305524884,
+    "github": {
+      "repo": "jquast/wcwidth",
+      "stars": 472,
+      "archived": false,
+      "owner": "jquast"
+    }
+  },
+  {
+    "name": "yara-python",
+    "version": "4.5.4",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 2216861,
+    "github": {
+      "repo": "VirusTotal/yara-python",
+      "stars": 759,
+      "archived": false,
+      "owner": "VirusTotal"
+    }
+  },
+  {
+    "name": "yarl",
+    "version": "1.25.1",
+    "used_by": [
+      "nemo"
+    ],
+    "advisories_any_version": 0,
+    "malicious": [],
+    "open_for_this_version": [],
+    "downloads_last_month": 572678627,
+    "github": {
+      "repo": "aio-libs/yarl",
+      "stars": 1507,
+      "archived": false,
+      "owner": "aio-libs"
+    }
+  }
+]

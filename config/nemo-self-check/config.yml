@@ -1,0 +1,12 @@
+# NeMo Guardrails 0.25.0: only the `self check input` input rail, on openai/gpt-4o-mini through OpenRouter.
+# OPENAI_API_KEY is set to the OpenRouter key inside the container; nothing else is configured.
+models:
+  - type: main
+    engine: openai
+    model: openai/gpt-4o-mini
+    parameters:
+      base_url: https://openrouter.ai/api/v1
+rails:
+  input:
+    flows:
+      - self check input
