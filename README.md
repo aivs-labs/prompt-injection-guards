@@ -147,4 +147,4 @@ A text with no answer in some run is left out of that guard's count, which is wh
 | `score.py` | turns `results/raw/` into `results/results.json` |
 | `results/` | raw verdicts of every run, scored results, dependency vetting, model files and hashes |
 | `secrets.env.example` | which keys are needed, without values |
-| `LICENSE` | MIT |
+| `LICENSE` | PolyForm Noncommercial 1.0.0: free to read, run and change, not for commercial use |
